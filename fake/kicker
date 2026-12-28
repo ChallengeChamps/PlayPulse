@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -171,10 +172,10 @@
           <!-- Hero-Bild -->
           <figure class="mb-5">
             <div class="relative overflow-hidden bg-[#0a1628] rounded-sm aspect-video border border-kickborder">
-              <!-- Sofort sichtbares 16:9-Hero-Bild (Flutlicht-Stadion-Atmosphäre im Goodison Park) -->
+              <!-- Sofort sichtbares 16:9-Hero-Bild -->
               <img
-                src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1200&q=85"
-                onerror="this.src='https://placehold.co/1200x675/0f2544/FFFFFF?text=Goodison+Park+Flutlicht+Atmosph%C3%A4re'"
+                src="foto1.png"
+                onerror="this.src='https://placehold.co/1200x675/0f2544/FFFFFF?text=foto1.png'"
                 alt="Heftige Proteste im Goodison Park: City-Spieler diskutieren nach dem Elfmeterpfiff fassungslos mit dem Schiedsrichter."
                 class="w-full h-full object-cover"
               />
